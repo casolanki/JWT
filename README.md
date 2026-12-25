@@ -1,4 +1,4 @@
-# JWT Authentication with Refresh Tokens (learning project)
+# JWT Authentication with Refresh Tokens 
 
 A small but realistic ASP.NET Core + React project for learning JWT access tokens,
 refresh-token rotation, replay detection and CSRF protection.
